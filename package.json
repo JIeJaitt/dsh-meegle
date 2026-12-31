@@ -4,6 +4,7 @@
   "description": "Feishu Project (Meegle) requirements list for DeepSeek Harness — search, filter, sort, and start a DSH session from a requirement.",
   "type": "module",
   "main": "src/index.js",
+  "license": "SEE LICENSE IN LICENSE",
   "exports": {
     ".": "./src/index.js",
     "./client": "./src/client.js",
@@ -19,6 +20,7 @@
     "docs",
     "icon.svg",
     "cordis.patch.yml",
+    "LICENSE",
     "README.md",
     "README.en.md",
     "CHANGELOG.md"

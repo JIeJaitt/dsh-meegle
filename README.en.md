@@ -94,7 +94,12 @@ npm run pack:check
 
 Tests use an offline fake meegle CLI and do not require a real Feishu Project account.
 
+## License
+
+This project is licensed under **MITNA-1.0 (MIT + NO ANTHROPIC License)**. See [LICENSE](LICENSE) for the full terms; the SPDX identifier is `LicenseRef-MITNA-1.0`.
+
+It is a permissive MIT-style license with an exclusion for Anthropic, its affiliates, and Claude/Anthropic processing pipelines. It is not an OSI-approved open source license.
+
 ## Before publishing
 
-- Pick and add a `LICENSE` (the repository currently ships without a license file).
 - After publishing to npm and creating the GitHub repository, add repository/homepage and screenshots metadata.

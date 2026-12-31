@@ -94,7 +94,12 @@ npm run pack:check
 
 测试使用离线 fake meegle CLI，不需要真实飞书项目账号。
 
+## 许可证
+
+本项目采用 **MITNA-1.0（MIT + NO ANTHROPIC License）**，完整条款见 [LICENSE](LICENSE)；SPDX 标识为 `LicenseRef-MITNA-1.0`。
+
+它对 Anthropic 及其关联实体和 Claude/Anthropic 处理管线做了排除；对其他人保留 MIT 风格的宽松授权。该协议不是 OSI 认可的开源许可证。
+
 ## 发布前待办
 
-- 选择并添加 `LICENSE`（仓库当前尚未附带许可证文件）。
 - 发布 npm 包并创建 GitHub 仓库后，补充仓库主页/screenshots 等信息。
