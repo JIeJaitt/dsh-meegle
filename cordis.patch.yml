@@ -1,0 +1,7 @@
+# dsh-meegle：飞书项目（Meegle）需求单列表，注入 DSH profile。
+# Host 半区注册 /api/dsh-meegle/list 路由并调用本机 meegle CLI 读取数据；
+# Client 半区注册 sidebar.panellist（需求单列表入口）与 main（列表面板）。
+# 默认不写个人配置：安装后请在插件配置里填写 projectKey，或参考 README 覆盖 config。
+- insert:
+    - id: dsh-meegle
+      name: dsh-meegle

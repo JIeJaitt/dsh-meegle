@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+package/
+coverage/
+.env
+.DS_Store
+Thumbs.db

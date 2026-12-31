@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Requirements list",
+    "description": "Feishu Project (Meegle) requirements list for DSH: search, filter by type/business line/stage, sort by priority or update time, and start a DSH session from a requirement.",
+    "detail": "docs/DETAIL.md"
+  }
+}
